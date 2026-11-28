@@ -16,3 +16,5 @@ mlops-lab-01/
 ├── training_gate.txt         # Minimum F1 score threshold required for promotion
 ├── requirements.txt
 └── README.md
+
+## implementing MLOps CI/CD
